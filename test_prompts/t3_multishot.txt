@@ -1,0 +1,29 @@
+Classify the sentiment of the following text as Positive, Negative, or Neutral.
+
+Example 1:
+Input: "I absolutely love this new phone! The camera quality is incredible."
+Output: Positive
+
+Example 2:
+Input: "The service was terrible and the food was cold."
+Output: Negative
+
+Example 3:
+Input: "I went to the store and bought some groceries."
+Output: Neutral
+
+Example 4:
+Input: "This is the best day of my life, everything went perfectly!"
+Output: Positive
+
+Example 5:
+Input: "The product broke after just two days of use, very disappointed."
+Output: Negative
+
+Example 6:
+Input: "The meeting has been rescheduled to next Thursday at 3 PM."
+Output: Neutral
+
+Now classify the following:
+Input: "The new software update fixed some bugs but introduced new ones, making it a mixed experience overall."
+Output:
